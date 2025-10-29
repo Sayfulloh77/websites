@@ -1,0 +1,75 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,red,black);
+}
+.page1 {
+    width: 80%;
+    margin: 0 auto;
+    height: 100vh;
+    background: linear-gradient(135deg, blue,rgb(25, 25, 25));
+}
+.header1{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+.brand {
+    width: 40%;
+    font-weight: 400;
+    font-size: 40px;
+    letter-spacing: 0.2%;
+}
+.main-link {
+    width: 60%;
+    display: flex;
+    gap: 70px;
+}
+.main-link i {
+    list-style: none;
+}
+.main-link a {
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.main-link a:hover {
+    opacity: 40%;
+    color: #000;
+}
+.Login {
+    color: #000;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.Login:hover {
+    color: #fff;
+    opacity: 50%;
+}
+main {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+button {
+    padding: 20px 40px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+button:hover {
+    color: #fff;
+    background: #000;
+}
